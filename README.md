@@ -1,30 +1,29 @@
-# Dimika-investment
-# 👋 Hi, I'm Lod of Tech
+# 📁 TITAN_TECH_INVESTMENT_MARKET [Ω v1.0.1]
 
-### 🚀 Technical Entrepreneur & Full-Stack Developer
-Founder of **Titan Tech Investment**, specializing in business management tools and mobile repair tracking solutions.
+### > STATUS: SECURE_BOOT_ACTIVE 🚀
+Founder of **Titan Tech Investment**. Building the future of gadget repair and automated tech solutions.
 
-[![Visit My Website](https://img.shields.io/badge/Visit-Titan--Tech--Investment-red?style=for-the-badge&logo=github)](https://regilator.github.io/titan-tech-investment-)
-
----
-
-### 🛠️ Tech Stack & Skills
-* **Languages:** Python, HTML5, CSS3, JavaScript
-* **Frameworks:** Kivy, Buildozer (Mobile Development)
-* **Platforms:** GitHub Pages, Hugging Face, Android/Windows/iOS
-* **Specialties:** Cross-platform Apps, USSD Automation, and Repair Management Systems
+[![Visit Market Terminal](https://img.shields.io/badge/Launch-Market--Terminal-red?style=for-the-badge&logo=gitbook)](https://regilator.github.io/titan-tech-investment-market/)
 
 ---
 
-### 📂 Featured Projects
-- 📱 **Titan Tech Hub** – Integrated business management and gadget repair tracking.
-- 💳 **Airtime Hub** – USSD automation and digital scratch card features.
-- 💬 **Sparkle Messenger** – Unified cross-platform messaging experience.
+### 💻 PROPRIETARY_SYSTEM_SKILLS
+- **Languages:** Python, HTML5, CSS3, JavaScript
+- **Frameworks:** Kivy, Buildozer (Mobile Development)
+- **Services:** 🔧 REPAIRS | 💻 SOFT | 💀 HACK | 🎮 GAMES
+- **Specialties:** USSD Automation, Device Repair Tracking, and Cross-platform Apps
 
 ---
 
-### 📫 Connect with Me
-- 🌐 [Official Website](https://regilator.github.io/titan-tech-investment-)
-- 💼 Business: Titan Tech Investment
+### 📂 SYSTEM_PROJECTS
+- 🔧 **DEVICE_REPAIR_TRACKER** – Real-time tracking system for gadget repairs.
+- 💳 **AIRTIME_HUB** – Automated USSD and digital scratch card features.
+- 💬 **SPARKLE_MESSENGER** – Unified messaging protocol for mobile & desktop.
 
-*"Building professional tools for the future of tech repair and mobile efficiency."*
+---
+
+### 📞 CONTACT_CONNECTION
+- 🌐 [Titan Tech Market Dashboard](https://regilator.github.io/titan-tech-investment-market/)
+- 💼 Technical Enterprise: Titan Tech Investment
+
+> *"SYSTEM_ACTIVE: Providing professional technical tools for the next generation of mobile efficiency."*
